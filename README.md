@@ -28,7 +28,7 @@ WorldEdit-style, fire projectiles, raise a shield dome, and run command effects,
 **Author:** Pandzio21
 **Download:** https://modrinth.com/mod/command_block_staff_addon
 **Wiki / docs:** https://pandzio21.github.io/command-block-staff/
-**Minecraft:** 1.21 · **Loaders:** Fabric & NeoForge
+**Minecraft:** 1.21 and 1.21.1 · **Loaders:** Fabric & NeoForge
 
 ---
 
@@ -36,32 +36,30 @@ WorldEdit-style, fire projectiles, raise a shield dome, and run command effects,
 
 Drop **both** jars into your `.minecraft/mods` folder:
 
-- `staff-mod-1.0.0-beta.1-fabric.1.21.jar` — the base **AvM Staff Mod**
-- `staff-mod-commandblock-1.0.0-beta.1-fabric.1.21.jar` — **this add-on**
+- the base **[AvM Staff Mod](https://modrinth.com/mod/avm-staff)**
+- **this add-on**: `commandblockstaff-<version>-fabric.jar` or `commandblockstaff-<version>-neoforge.jar`
 
-**Dependencies:** Fabric API, Fabric Language Kotlin, Architectury — for **Minecraft 1.21**.
+**Fabric:** Fabric API, Fabric Language Kotlin, Architectury API. **NeoForge:** Kotlin for Forge, Architectury API.
 The add-on does **not** work on its own; it requires the base AvM Staff Mod.
 
 ---
 
 ## Abilities
 
-Switch with **`Z` + scroll**. Insert a command block into the staff to begin.
+Put a command block into the staff (**R**) and switch abilities with **Z + scroll**.
 
 | # | Ability | What it does |
 |---|---------|--------------|
-| 1 | **Beam** | Grab an entity in your look direction and reel it in (adjustable distance). |
-| 2 | **Electrify** | Zap and tag mobs/blocks; clear all with **F4**. |
-| 3 | **Placement** | Place & fill blocks (modes below). |
-| 4 | **Projectile** | Launch projectiles; left-click for the quick chooser. |
-| 5 | **Shield** | Toggle a translucent protective dome (adjustable radius). |
-| 6 | **Commands** | Left-click a mob — or yourself — for a quick effect chooser. |
+| 1 | **Beam** | Grab mobs and players (up to five at once), carry them, choke them, throw them. |
+| 2 | **Electrify** | Freeze entities and charge blocks. **X** takes the charge off. |
+| 3 | **Placement** | Single Block, Fill, Move Surface, Floor Maker, Defense Wall and Shaper. |
+| 4 | **Projectile** | Arrows, fireballs, TNT, food or any entity, plus a swarm you control. |
+| 5 | **Shield** | A dome around you, or shields placed in the world. |
+| 6 | **Commands** | Effects, enchantments, items, structures and your own commands. |
 
-### Placement modes (cycle with **Left Alt**)
-- **Single Block** — place on a block face or in mid-air.
-- **Fill** — WorldEdit-style: left-click Pos1, right-click Pos2 → fills the cuboid (live preview).
-- **Attack Tracker** / **Block Tracker** — tracking/auto-build utilities.
-- **Easy stairs** — in Placement, **jump while walking forward** to build a staircase under you.
+You can also ride the staff, put one of three **Master enchantments** on it, and control all of it with the
+`ability` command. The full guide is in the
+[docs](https://pandzio21.github.io/command-block-staff/) and in the in-game wiki.
 
 ---
 
@@ -70,16 +68,19 @@ Switch with **`Z` + scroll**. Insert a command block into the staff to begin.
 | Key | Action |
 |-----|--------|
 | `Z` + scroll | Change ability |
-| `` ` `` + scroll | Adjust the current ability's setting |
-| `Left Alt` | Cycle placement mode |
-| `V` | Open ability settings screen |
-| `F4` | Clear electrified |
-| `G` | Fast Choose (hold + scroll favorites, release to confirm) |
-| `R` | Add/remove the staff item *(base mod)* |
-| Left-click | Quick chooser — effects (Commands), projectiles (Projectile), Fill Pos1 (Placement) |
+| `Left Alt` | Change the ability's mode |
+| `` ` `` + scroll | Adjust the current ability |
+| `V` | Open the ability's menu |
+| `Tab` | Staff Modifier: hold it with a click or scroll for a second action |
+| `X` | Un-electrify what you aim at |
+| `C` | Choke what the Beam holds |
+| `B` | Your Master enchantment's action |
+| `U` | Undo the last command action |
+| `G` | Ride the staff |
+| `F6` | Quickbinds |
+| `R` | Put the command block in or take it out *(base mod)* |
 
-All keybinds are rebindable under **"Staff Mod"** in Controls. A **Mod Menu** config screen exposes
-HUD/feedback toggles, billboard scale & duration, and default beam/dome sizes.
+Everything is rebindable in **Options → Controls → Command Block Staff Addon**.
 
 ---
 

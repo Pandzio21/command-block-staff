@@ -68,6 +68,7 @@ extra:
 nav:
   - Home: index.md
   - Installation: installation.md
+  - Getting Started: start.md
   - Controls: controls.md
   - Abilities:
       - Beam: abilities/beam.md
@@ -76,8 +77,11 @@ nav:
       - Projectile: abilities/projectile.md
       - Shield: abilities/shield.md
       - Commands: abilities/commands.md
+      - Staff commands: abilities/staff-commands.md
   - Ride the Staff: ride.md
+  - Master Enchantments: masters.md
   - Settings: settings.md
   - Troubleshooting: faq.md
+  - Changelog: changelog.md
 
 # (docs site auto-deploys via .github/workflows/docs.yml)

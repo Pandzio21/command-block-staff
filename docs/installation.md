@@ -30,10 +30,12 @@ Those are minimums — anything newer in the same 1.21.x line is fine.
 - **[GeckoLib](https://modrinth.com/mod/geckolib)** 4.5.0+ — only for the animated model when you
   **[ride the staff](ride.md)**. Flying works without it; you just don't get the animation.
 - **[Mod Menu](https://modrinth.com/mod/modmenu)** (Fabric) — puts a config button in the mod list.
-- **[Cloth Config](https://modrinth.com/mod/cloth-config)** — a nicer settings screen. Without it you get
-  the built-in one, which does the same job.
+- **[Figura](https://modrinth.com/mod/figura)** — avatars follow the staff's poses while you hold it and while
+  you ride it. The Alan Becker Stick Figures avatar works out of the box.
 
-None of these ship inside the jar, so install whichever you want yourself.
+You no longer need Cloth Config. The add-on has its own settings screen.
+
+The optional mods do not ship inside the jar, so install whichever you want yourself.
 
 !!! warning "GeckoLib on 1.21.1"
 
@@ -47,10 +49,11 @@ None of these ship inside the jar, so install whichever you want yourself.
 ## Getting the staff
 
 Put a **command block** into a Royal Staff or Scepter of Friendship — that's the base mod's insert key,
-**R** by default — and hold it:
+++r++ by default — and hold it:
 
 <figure markdown="span">
   ![Command block in the staff](assets/staffview3d.png){ width="150" }
 </figure>
 
-**Z + scroll** picks an ability and you're away.
+++z++ + scroll picks an ability and you're away. A short tutorial shows up the first time you hold it. More in
+[Getting Started](start.md).

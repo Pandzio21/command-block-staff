@@ -1,32 +1,27 @@
 # Electrify
 
-Point at something and zap it. Mobs freeze solid; so do players — no walking, no jumping, until you let
-them go.
+Electrify charges blocks and entities with electricity. An electrified mob stops dead: it floats where it was and cannot move until you take the charge off. Players are frozen in place too.
 
-- **Right-click** — zap whatever you're aiming at: a mob, a block, or just the air.
-- **X** — un-zap it. **U** undoes that if you didn't mean it.
-- **Shift** — show me what I've zapped.
+An electrified block works differently: it is not frozen, it protects itself. Anyone who hits it to break it gets a shock - half a heart of damage and a knock back - and the block stays.
 
-It doesn't wear off. Whatever you electrify stays electrified until you deal with it.
+| | |
+|---|---|
+| Hold right-click | electrify what you aim at |
+| ++x++ | remove electrification from what you aim at |
+| ++shift++ | show everything that is electrified nearby |
 
-Blocks the staff is currently *moving* — a Defense Wall, a block trail, a Move Surface slab — can't be
-zapped. They get torn down and rebuilt every tick, so the mark would just end up floating in the air where
-the block used to be. Blocks you **place against** something electrified do pick up the charge, though.
+While you electrify something, the data merge command that does it floats above it.
 
-## Reveal
+!!! tip
 
-Hold **Shift** with Electrify out and everything you've zapped lights up:
+    How far ++shift++ reveals electrified things is **Electrify reveal range** in client settings. Whether electricity hurts or reacts to copper is up to the server. See [client settings](../settings.md#settings-client-electrify).
 
-- **Blocks** get a white wireframe, sized to the block's actual shape (a slab gets a slab-shaped box, not a
-  full cube), and you can see it through walls.
-- **Entities** throw off sparks.
+## Settings { #electrify-settings }
 
-Your game decides this from your own crouch, so it shows up the moment you press the key and can never
-disagree with what's really electrified. It's just for you — nobody else sees your reveal.
-
-## Conductive blocks
-
-Electrified **copper** and **water** carry the current: anything alive within 5 blocks takes half a heart
-every half second. A pool becomes a trap.
-
-Short range, by the way — nowhere near the beam's reach.
+| | |
+|---|---|
+| Electrify reveal range | how far ++shift++ shows electrified things  <small>(default 10, range 4-30)</small> |
+| Advanced electrify outline | outline electrified blocks as one shape  <small>(default on)</small> |
+| Electrify: show particles | sparks on electrified things (server)  <small>(default on)</small> |
+| Electrify: deals damage | charged copper and water hurt everything within 5 blocks (server)  <small>(default off)</small> |
+| Electrify: reacts to copper | electricity reacts to copper blocks (server)  <small>(default off)</small> |

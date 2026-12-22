@@ -1,38 +1,63 @@
 # Shield
 
-Right-click and a force-field dome goes up around you. **`` ` `` + scroll** sizes it, 1.5 to 8, in tenths,
-easing smoothly rather than jumping between sizes.
+Shield has two modes, switched with ++left-alt++: Shield, a force field around you, and [Place Shield](#shield-place).
 
-While it's up:
+## Shield { #shield-dome }
 
-- Nothing hurts you. Explosions don't even knock you back.
-- Mobs and players get pushed out. Items and XP drift straight through.
-- Incoming projectiles bounce off with a spark instead of vanishing into it.
-- **The void still kills you.** A force field is not a parachute.
+| | |
+|---|---|
+| Right-click | turn the shield on or off |
+| `` ` `` + scroll | make it bigger or smaller |
+| ++shift++ + right-click | [let a player or mob through](#shield-whitelist) |
+| ++v++ | the list of who can come through |
 
-Small domes are egg-shaped and round out as they grow. The surface ripples — you can tune how much. Switch
-on **Shield durability** and it soaks up a set amount of damage before shattering. It drops when you die,
-other players see your colour and wobble, and it scales with your `generic.scale`, so a giant player gets a
-giant dome instead of one sitting around their ankles.
+While it is up, you take no damage and explosions do not move you. Mobs and players are pushed out and projectiles bounce off. Dropped items and XP pass through.
 
-## Whitelist
+Small shields are tall and egg-shaped; large ones are round domes.
 
-Whitelisted people can stand inside without being shoved out, and they're safe from damage while they're in
-there.
+!!! tip
 
-- **Shift + right-click** someone to add them.
-- **V** opens the menu — players and mobs on separate tabs, with search.
+    Change your shield's colour, how much it wobbles and where its widest part sits in **Client settings, Abilities, Shield**. See [client settings](../settings.md#settings-client-shield).
 
-The list lives **on the staff**, so it survives restarts and goes with the item if you hand it to someone.
-Offline players stay listed so you can still manage them, mobs with the same name get numbered (1), (2)…,
-and anything that dies drops off by itself.
+!!! warning
 
-### Your mount is automatic
+    If the server turns on shield durability, the shield can only take so much before it shatters.
 
-Get on a horse, donkey, pig, whatever, with Shield selected and it's whitelisted for you straight away —
-and **locked** there until you get off. The menu shows it as **⚓ Riding** instead of a Remove button.
+## Settings { #shield-settings }
 
-Without that the barrier would treat your own horse as an intruder and shove it out from under you the
-moment the dome went up. The lock covers every way of removing it, so you can't drop it by accident while
-you're still sitting on it. Get off and it goes back to being a normal entry — still whitelisted, so
-climbing back on needs nothing.
+| | |
+|---|---|
+| Default dome radius | the size a new shield starts at (server)  <small>(default 2, range 1.5-4)</small> |
+| Shield wobble | how much the surface ripples  <small>(default 1, range 0-3)</small> |
+| Shield centre height | how high above your feet the widest part sits  <small>(default 1, range 0-2.5)</small> |
+| Shield color | the colour of your shield |
+| Shield durability (breaks) | shields can break (server)  <small>(default off)</small> |
+| Shield max damage | how much a shield takes before it breaks (server)  <small>(default 20, range 5-200)</small> |
+
+## Place Shield { #shield-place }
+
+Place Shield puts shields in the world instead of around you. Each one stays where you put it and blocks projectiles and mobs.
+
+| | |
+|---|---|
+| Right-click | place a shield where you aim |
+| ++shift++ + right-click | open the list of your placed shields |
+
+The Commands ability can place one too, at typed coordinates: see [Place Shield command](commands.md#commands-misc-shields).
+
+### On entities { #shield-place-entities }
+
+With [Defense Master](../masters.md#masters-defense) you can put a shield on a mob or a player. It moves with them and takes hits for them. When one breaks, you get a message.
+
+## Who gets through { #shield-whitelist }
+
+By default your shield pushes everyone out. You can let chosen players and mobs through.
+
+| | |
+|---|---|
+| ++shift++ + right-click | add or remove the player or mob you aim at |
+| ++v++ | the whitelist menu, with everyone you have let through |
+
+With [Defense Master](../masters.md#masters-defense) other players can always come inside your shield.
+
+The list is stored on the staff, so it goes with the item if you hand it to someone. Whatever you are riding is let through on its own for as long as you sit on it.

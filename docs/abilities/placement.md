@@ -1,101 +1,174 @@
 # Placement
 
-Pick a block with **V**, then build. **Left Alt** cycles the modes.
+Placement builds with the block you choose. Pick it in [Block Selection](#placement-blocks) with ++v++, or middle-click a block in the world.
 
-Haven't picked one yet? The staff says so instead of quietly doing nothing, and the beam stays off rather
-than promising a block that isn't coming.
+- **[Single Block](#placement-single)** — One block on the face you aim at. Hold ++tab++ to paint.
+- **[Fill](#placement-fill)** — Fill or clear a box between two corners.
+- **[Move Surface](#placement-surface)** — Grab a wall or floor and slide it, or make it thicker.
+- **[Floor Maker](#placement-tracker-floor)** — A path or platform appears under you as you walk.
+- **[Defense Wall](#placement-tracker-defense)** — A wall in front of you that you push where you aim.
+- **[Shaper](#placement-tracker-shaper)** — Walls, stairs and platforms that follow your aim.
 
-The **Pick Block** key (Left Ctrl by default, rebindable) + right-click is an eyedropper in every mode.
-If you've got sneak on the same key, the mode action wins and the picker steps aside — move either one and
-you get both back.
+Press ++left-alt++ to go through the modes. Block Tracker has three modes of its own, and the cycle goes through them before it leaves.
 
-## Single Block
+## Sub-modes { #placement-submodes }
 
-Click to place on the face you're looking at. Works in mid-air too. **Hold the build modifier** (++tab++)
-to paint a trail as you walk.
+Most modes have a second setting, like Place, Replace or Air. ++tab++ + right-click switches it, and the hint card at the top of the screen says what it will switch to.
 
-**Shift + right-click** cycles what a click does:
+!!! tip
+
+    ++u++ takes back the last thing you built.
+
+## Settings { #placement-settings }
 
 | | |
 |---|---|
-| **Place** | Normal — needs an empty spot |
-| **Replace** | Overwrites whatever you're aiming at |
-| **Air / Remove** | Deletes it (no block needed) |
+| Full stairs (solid ramp) | stairs are filled underneath  <small>(default off)</small> |
+| CB all faces 'back' | a placed command block shows its back on every face  <small>(default off)</small> |
+| Defense Wall: max distance | how far a wall can be pushed (server)  <small>(default 30, range 3-60)</small> |
+| Affect unbreakable blocks | Placement may move and replace bedrock and barriers (server, off) |
 
-## Fill
+## Choosing blocks { #placement-blocks }
 
-Left-click one corner, right-click the other, and it fills — with a live preview, up to 32768 blocks.
-**Shift + right-click** flips between filling and deleting.
+Block Selection opens with ++v++ in Placement. Pick a block and every placement mode builds with it.
 
-## Move Surface
+### Tabs { #placement-blocks-tabs }
 
-Grab a whole wall, floor or ceiling and drag it around.
+| | |
+|---|---|
+| All Blocks | every block, filtered by creative group from the list on the left |
+| Favourites | your own blocks, sorted into categories you make |
+| Recent | the blocks you used last |
+| Packs | groups of blocks you can build with as a set |
 
-- **Right-click** grabs the surface you're looking at. **Right-click again** lets go.
-- **`` ` `` + scroll** moves it. The **build modifier** switches between **Move** and **Resize** (resize
-  makes it thicker or thinner instead of sliding it).
-- **U** undoes the move.
+### Favourites { #placement-blocks-favourites }
 
-Direction comes from where you're looking and **keeps updating as you turn** — spin around mid-move and it
-carries on the new way. Scroll up always pushes away from you. Vertical needs a deliberate steep look, so
-glancing down at a wall won't quietly turn a sideways push into a downward one.
+Make categories in the Favourites tab, fold them with the arrow, drag blocks between them and drag a category to move it. Double-click a name to rename it.
 
-It takes the blocks **behind** the face too, so a thick wall moves as one piece instead of shedding its
-front layer. That's capped, so aiming at a hillside doesn't drag half the terrain with it.
+### Search { #placement-blocks-search }
 
-Unbreakable blocks are never part of a selection, and a move will never write over or clear one — bedrock,
-barriers and command blocks stay exactly where they are, whether you slide a slab into them or resize
-through them.
+Every tab has a search bar, Favourites and Packs included.
 
-If part of your selection actually gets destroyed while you're holding it (sand falls, a creeper, someone
-mines it), those blocks drop out instead of reappearing when you move. A block that merely *changes* —
-grass going to dirt once you move it somewhere dark — stays put in the selection.
+### Quick-choose { #placement-blocks-quick }
 
-Put the staff away (different slot, different ability, different mode) and the surface is released: the
-blocks stay where they are, **U** still undoes it, and the beam and label go with it.
+In most placement modes left-click opens a quick block chooser (Fill uses it for its first corner). Scroll to pick and click to choose.
 
-## Block Tracker
+## Single Block { #placement-single }
 
-Three sub-modes, also on **Left Alt**.
+Places one block on the face you are looking at, the same way your hand does. It also works in mid-air.
 
-### Floor Maker
+| | |
+|---|---|
+| Right-click | place |
+| Hold ++tab++ | paint: place as you sweep the staff |
+| ++tab++ + right-click | switch Place / Replace / Air |
 
-Walk forward and it paves under you. The beam comes off the staff tip in your colour and sticks to the
-block it's laying.
+| | |
+|---|---|
+| Place | put a block in the air in front of the face |
+| Replace | swap the block you aim at for yours |
+| Air | remove the block you aim at |
 
-### Defense Wall
+## Fill { #placement-fill }
 
-Hold right-click and a wall hangs in front of you, following your aim **in 3D** — sweep it from the ground
-up over your head and it tracks the whole way.
+Fills a box between two corners, like `/fill`.
 
-- **`` ` `` + scroll** sets how far out it sits. It shoves and hurts anything it runs into, **any** time it
-  actually moves — including swinging it sideways through a mob, not just sliding it in and out. The push
-  follows the wall's own direction of travel, so pulling it back drags mobs toward you and pushing it down
-  presses them into the ground.
-- **Damage depends on the block.** Dirt barely stings; iron, diamond and obsidian hit progressively harder.
-- **Pick a different block while it's up** and the wall re-materialises in the new one.
-- **Left-click destroys the wall** — the whole thing, instantly. Only blocks the wall itself placed get
-  removed, so it won't take a bite out of the terrain it was leaning against.
-- **Shift + right-click** takes a standing wall back over; plain right-click starts a fresh one.
+| | |
+|---|---|
+| Left-click | set the first corner |
+| Right-click | set the second corner and fill |
 
-The label is an attack tracker — `tp @e[tag=<block>_attack_tracker] ^ ^ ^<distance>` — in your beam's
-colours, following the wall every tick.
+You see a preview of the box before it is filled. A fill can hold up to 32768 blocks. When it finishes, the `/fill` command flies from the staff to the middle of the box.
 
-### Shaper
+### Fill types { #placement-fill-types }
 
-**Build modifier + right-click** switches shape (Wall / Stairs / Platform). Hold right-click to build.
+| | |
+|---|---|
+| Solid Block | fill the box with your block |
+| Air / Remove | clear the box |
+| Replace Existing | only swap blocks that are already there |
 
-- **Sneak while shaping** and it destroys instead, carving a 3×3 out of whatever you point at.
-- Stairs are sized by looking up **or down**: straight up is a full flight up, straight down cuts one into
-  the ground. **`` ` `` + scroll** fine-tunes on top. They play a break sound when you shrink them and run
-  at **any angle**, not just north/south/east/west.
-- **Stairs clear their own headroom** — four blocks above every step, so a flight cut into a hillside is
-  actually walkable. Bedrock and other unbreakables are left alone.
-- Going **down**, each step replaces the ground it cuts through, so you end up with a staircase and not a
-  hole. "Full stairs" only applies going up.
+++tab++ + right-click switches between them.
 
-## Easy stairs
+## Move Surface { #placement-surface }
 
-Jump while walking forward with the **build modifier** held and a block drops under you.
+Grabs the surface you are looking at and moves it, or makes it thicker or thinner. The direction is taken from where you look.
 
-The **V** chooser has tabs and search, and you can drag its corner to resize it.
+| | |
+|---|---|
+| Right-click | grab the surface you aim at |
+| `` ` `` + scroll | move, resize or build the prison |
+| Right-click again | let go of the surface |
+| ++tab++ | switch Move / Resize / Prison |
+
+### Move { #placement-surface-move }
+
+Slides the whole surface forwards or backwards. Mobs in the way are pushed along. While it moves, the clone command that does it floats above it.
+
+### Resize { #placement-surface-resize }
+
+Makes the surface thicker or thinner, copying its own blocks layer by layer.
+
+### Prison { #placement-surface-prison }
+
+Grows like Resize but stays hollow inside, a closed cage. It does not push mobs, so you can build it around one.
+
+## Block Tracker { #placement-tracker }
+
+Block Tracker builds while you move or aim. It has three modes, and ++left-alt++ goes through them before it leaves Block Tracker.
+
+### Floor Maker { #placement-tracker-floor }
+
+Hold right-click and a floor appears under your feet wherever you walk, so you can walk over gaps and water.
+
+!!! tip
+
+    **Full stairs** fills stairs in solid underneath. See [client settings](../settings.md#settings-client-placement).
+
+++tab++ + right-click switches between a narrow path and a wide platform. Switching does not start building.
+
+#### Platform size { #placement-tracker-floor-size }
+
+| | |
+|---|---|
+| ++tab++ + scroll | platform width |
+| ++shift++ + scroll | platform length |
+
+The platform can be 1 to 9 blocks each way. It starts at 5 by 5. The hint card at the top of the screen shows the size.
+
+### Defense Wall { #placement-tracker-defense }
+
+Raises a wall of your block in front of you and pushes it where you aim. Anything the wall runs into is shoved away from you.
+
+| | |
+|---|---|
+| Right-click | raise the wall |
+| `` ` `` + scroll | move it closer or further |
+| Left-click | destroy the wall; with stairs, leave the stairs standing for good |
+| ++shift++ + right-click | grab the wall again |
+| ++tab++ + scroll | turn the wall into stairs that run forward |
+
+#### Stairs { #placement-tracker-defense-stairs }
+
+With ++tab++ + scroll the wall turns into a staircase that runs forward, like the Shaper's: each step one block further and one block higher. Scroll up for stairs climbing away from you, down for stairs coming down towards you; every notch adds a step. Scroll back to zero for a flat wall.
+
+#### Speed { #placement-tracker-defense-speed }
+
+A wall pushed far away sweeps at about the same speed as one close to you, so it never jumps across the screen when you turn.
+
+#### With a Master { #placement-tracker-defense-masters }
+
+[Attack Master](../masters.md#masters-attack) turns the Defense Wall into the Attack Tracker. [Combat Master](../masters.md#masters-combat) lets you change the wall's width, height and thickness.
+
+### Shaper { #placement-tracker-shaper }
+
+Builds a shape that follows your aim: a wall, a staircase or a platform.
+
+| | |
+|---|---|
+| ++tab++ + right-click | switch shape |
+| Look up or down | stairs go up or down |
+| `` ` `` + scroll | stairs: change the number of steps |
+| ++shift++ | destroy the shape |
+
+While you build, Wall, Stairs and Platform show a command bar with the `fill` command for what you are building, the same as Floor Maker.
