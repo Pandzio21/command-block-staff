@@ -30,6 +30,8 @@ The [Defense Wall](abilities/placement.md#placement-tracker-defense) becomes the
 
 Press ++g++ to turn on the Defense guard. It blocks hits aimed at you and answers with moves of its own: crushers that throw the attacker up and slam it down, cages sized to the mob, anvils, fangs, lightning, fog, bulwarks and levitation. What it does depends on what is attacking you, and it shows each move as a command.
 
+![The guard dropping an anvil on a zombie](assets/img/master_attack.png){ width="760" loading=lazy }
+
 !!! warning
 
     The guard is not perfect. It misses some hits, and if it takes too many in a short time it breaks for a few seconds.
@@ -48,6 +50,8 @@ Defense Master is about protecting others.
 
 Aim at a player or a mob and press ++b++. A beam hits them and they get helpful effects one after another, shown in a grid in the middle of the screen. Blessing has a cooldown of 10 seconds.
 
+![Blessing another player](assets/img/master_defense.png){ width="760" loading=lazy }
+
 The [Beam](abilities/beam.md) gets a Bless mode as well, and "staff bless" can be cast as a [command](abilities/commands.md#commands-misc-abilities).
 
 ### Shields { #masters-defense-shields }
@@ -61,6 +65,8 @@ Combat Master is for fighting up close. The staff deals 7 damage and projectiles
 ### Blocking { #masters-combat-block }
 
 Hold ++b++ to block with the staff, the way swords used to block. Block just as a hit lands to parry it.
+
+![Parrying a hit](assets/img/master_combat.png){ width="760" loading=lazy }
 
 ### Knockback { #masters-combat-knockback }
 

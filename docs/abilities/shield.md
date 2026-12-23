@@ -11,6 +11,8 @@ Shield has two modes, switched with ++left-alt++: Shield, a force field around y
 | ++shift++ + right-click | [let a player or mob through](#shield-whitelist) |
 | ++v++ | the list of who can come through |
 
+![Arrows bouncing off the shield](../assets/img/shield_dome.png){ width="760" loading=lazy }
+
 While it is up, you take no damage and explosions do not move you. Mobs and players are pushed out and projectiles bounce off. Dropped items and XP pass through.
 
 Small shields are tall and egg-shaped; large ones are round domes.
@@ -37,6 +39,8 @@ Small shields are tall and egg-shaped; large ones are round domes.
 ## Place Shield { #shield-place }
 
 Place Shield puts shields in the world instead of around you. Each one stays where you put it and blocks projectiles and mobs.
+
+![A placed shield protecting animals](../assets/img/shield_place.png){ width="760" loading=lazy }
 
 | | |
 |---|---|

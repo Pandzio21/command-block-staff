@@ -29,6 +29,8 @@ The staff has six abilities. Switch between them with ++z++ + scroll; the [abili
 - **+ command block** — In your off hand. Press ++r++ to put it in.
 - **= command staff** — The staff with a command block inside: every ability on this wiki.
 
+![Putting a command block into the staff with R](assets/img/start_insert.png){ width="760" loading=lazy }
+
 Hold a staff from the AvM Staff Mod in your main hand and a command block in your off hand, then press ++r++. The block goes into the staff. Press it again with an empty off hand to take it out.
 
 !!! tip

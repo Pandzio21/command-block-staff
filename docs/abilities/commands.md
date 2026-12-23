@@ -35,6 +35,8 @@ Commands casts commands from the staff. Pick one in the menu, load it, then cast
 
 Choosing a command and pressing Save loads it into the staff; right-click then casts it. The command types itself out at the tip of the staff, flies to the target and settles over its head, coloured the way Minecraft colours commands in chat.
 
+![Casting an effect on another player](../assets/img/commands_cast.png){ width="760" loading=lazy }
+
 !!! tip
 
     How long the command stays over the target is **Billboard time**, and **Command text label** hides it completely. Both are in **Client settings, Abilities, Commands**. See [client settings](../settings.md#settings-client-commands).
@@ -157,6 +159,8 @@ The Light follows the staff tip as you move and goes away when you stop holding 
 ## Structures { #commands-structures }
 
 Structure loads any saved structure: vanilla ones, ones from mods and datapacks, and those saved with a structure block.
+
+![The see-through preview of a structure](../assets/img/commands_structure.png){ width="760" loading=lazy }
 
 It shows the real shape of the structure as a see-through preview first, so you can put it exactly where you want it.
 

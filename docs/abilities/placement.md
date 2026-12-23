@@ -57,6 +57,8 @@ In most placement modes left-click opens a quick block chooser (Fill uses it for
 
 Places one block on the face you are looking at, the same way your hand does. It also works in mid-air.
 
+![Placing a single block](../assets/img/place_single.png){ width="760" loading=lazy }
+
 | | |
 |---|---|
 | Right-click | place |
@@ -72,6 +74,8 @@ Places one block on the face you are looking at, the same way your hand does. It
 ## Fill { #placement-fill }
 
 Fills a box between two corners, like `/fill`.
+
+![Filling an area with blocks](../assets/img/place_fill.png){ width="760" loading=lazy }
 
 | | |
 |---|---|
@@ -94,6 +98,8 @@ You see a preview of the box before it is filled. A fill can hold up to 32768 bl
 
 Grabs the surface you are looking at and moves it, or makes it thicker or thinner. The direction is taken from where you look.
 
+![Move, Resize and Prison](../assets/img/surface_modes.png){ width="760" loading=lazy }
+
 | | |
 |---|---|
 | Right-click | grab the surface you aim at |
@@ -104,6 +110,8 @@ Grabs the surface you are looking at and moves it, or makes it thicker or thinne
 ### Move { #placement-surface-move }
 
 Slides the whole surface forwards or backwards. Mobs in the way are pushed along. While it moves, the clone command that does it floats above it.
+
+![Pushing a wall into a cow](../assets/img/surface_move.png){ width="760" loading=lazy }
 
 ### Resize { #placement-surface-resize }
 
@@ -120,6 +128,8 @@ Block Tracker builds while you move or aim. It has three modes, and ++left-alt++
 ### Floor Maker { #placement-tracker-floor }
 
 Hold right-click and a floor appears under your feet wherever you walk, so you can walk over gaps and water.
+
+![A floor appearing over water](../assets/img/floor_maker.png){ width="760" loading=lazy }
 
 !!! tip
 
@@ -140,6 +150,8 @@ The platform can be 1 to 9 blocks each way. It starts at 5 by 5. The hint card a
 
 Raises a wall of your block in front of you and pushes it where you aim. Anything the wall runs into is shoved away from you.
 
+![The Defense Wall shoving mobs away](../assets/img/defense_wall.png){ width="760" loading=lazy }
+
 | | |
 |---|---|
 | Right-click | raise the wall |
@@ -152,6 +164,8 @@ Raises a wall of your block in front of you and pushes it where you aim. Anythin
 
 With ++tab++ + scroll the wall turns into a staircase that runs forward, like the Shaper's: each step one block further and one block higher. Scroll up for stairs climbing away from you, down for stairs coming down towards you; every notch adds a step. Scroll back to zero for a flat wall.
 
+![The Defense Wall as stairs](../assets/img/defense_stairs.png){ width="760" loading=lazy }
+
 #### Speed { #placement-tracker-defense-speed }
 
 A wall pushed far away sweeps at about the same speed as one close to you, so it never jumps across the screen when you turn.
@@ -163,6 +177,8 @@ A wall pushed far away sweeps at about the same speed as one close to you, so it
 ### Shaper { #placement-tracker-shaper }
 
 Builds a shape that follows your aim: a wall, a staircase or a platform.
+
+![Wall, Stairs and Platform](../assets/img/shaper.png){ width="760" loading=lazy }
 
 | | |
 |---|---|

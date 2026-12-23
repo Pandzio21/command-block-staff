@@ -33,9 +33,13 @@ While you hold something, the tp command that moves it floats above it.
 
 Hold mode carries the entity while you keep right-click down. Let go and it drops.
 
+![Holding a pig with the beam](../assets/img/beam_hold.png){ width="760" loading=lazy }
+
 ### Throwing { #beam-hold-throw }
 
 When you let go, the entity keeps the speed the beam gave it. Swing the staff and release mid-swing to throw it. With the entity in the beam, left-click launches it straight ahead.
+
+![Throwing a pig](../assets/img/beam_throw.png){ width="760" loading=lazy }
 
 ### Sound { #beam-hold-sound }
 
@@ -45,11 +49,15 @@ The beam hums while it holds something. The faster you swing it, the higher it s
 
 Bound mode sticks the entity to the tip of the staff. You do not have to hold anything: it follows you hands-free until you press right-click again.
 
+![A pig bound to the staff tip](../assets/img/beam_bound.png){ width="760" loading=lazy }
+
 A bound entity is never pushed into a wall. If the staff tip is inside a block, it waits at the nearest spot where it fits.
 
 ## Choke { #beam-choke }
 
 While the beam holds a mob or a player, hold ++c++ to choke it. It takes damage for as long as you hold the key.
+
+![Choking a zombie](../assets/img/beam_choke.png){ width="760" loading=lazy }
 
 !!! warning
 

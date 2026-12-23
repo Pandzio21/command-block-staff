@@ -113,6 +113,8 @@ The command menu also has the abilities as ready-made commands (`staff shield`, 
 
 `execute raycast` runs a command on whatever is under your crosshair, up to 64 blocks away. Write it in a custom command, like the other [staff commands]().
 
+![A raycast placing a gold block](../assets/img/commands_raycast.png){ width="760" loading=lazy }
+
 ```
 execute raycast <block|entity|item|all> run <command>
 ```
