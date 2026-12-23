@@ -1,77 +1,79 @@
 # Master Enchantments
 
-- **[Attack Master](#masters-attack)** — The hardest hits (10), the Attack Tracker and the Defense guard.
-- **[Defense Master](#masters-defense)** — Blessings, Beam Bless mode and shields for others.
-- **[Combat Master](#masters-combat)** — Blocking, parrying, Knockback against netherite and a wall you can shape.
+Three enchantments of a new type: **Unique**. A staff can have only one.
 
-There are three Master enchantments. A staff can only have one of them. Each changes how the staff fights and gives ++b++ its own action.
+![Unique Enchanted Books of the three Masters](assets/img/masters_unique.png){ width="760" loading=lazy }
 
-## Getting them { #masters-getting }
+| | | Damage | Projectile range | ++b++ |
+|---|---|---|---|---|
+| ![](assets/img/book_attack.png){ .item } | [Attack Master](#masters-attack) | 10 | 1.5x | tracker size |
+| ![](assets/img/book_defense.png){ .item } | [Defense Master](#masters-defense) | 4 | 1x | bless |
+| ![](assets/img/book_combat.png){ .item } | [Combat Master](#masters-combat) | 7 | 1.25x | block |
 
-Master books are found in bastion chests. Apply them to the staff on an anvil. Operators can also give them with the [Enchantments](abilities/commands.md#commands-enchantments) commands.
+Without a Master the staff deals 4 damage.
 
-## Damage { #masters-damage }
+## What Unique means { #masters-unique }
 
 | | |
 |---|---|
-| No Master | 4 |
-| Combat Master | 7 |
-| Attack Master | 10 |
+| Orange glint | instead of the purple one |
+| Orange name | the book is called Unique Enchanted Book |
+| Found, not enchanted | the enchanting table never offers it |
+
+## Getting them { #masters-getting }
+
+Bastion chests hide the books: about 8% of treasure chests and 2% of the others. Three Piglin Brutes guard a chest that has one. Put the book on the staff in an anvil.
+
+Operators can use [Enchantments](abilities/commands.md#commands-enchantments).
 
 ## Attack Master { #masters-attack }
 
-Attack Master makes the staff hit the hardest of the three: 10 damage.
+| | |
+|---|---|
+| ++b++, or ++shift++ + `` ` `` + scroll | Attack Tracker size |
 
 ### Attack Tracker { #masters-attack-tracker }
 
-The [Defense Wall](abilities/placement.md#placement-tracker-defense) becomes the Attack Tracker. ++b++ or Shift + `` ` `` + scroll changes its size. A bigger tracker is slower and knocks things back less.
-
-### Defense guard { #masters-attack-guard }
-
-Press ++g++ to turn on the Defense guard. It blocks hits aimed at you and answers with moves of its own: crushers that throw the attacker up and slam it down, cages sized to the mob, anvils, fangs, lightning, fog, bulwarks and levitation. What it does depends on what is attacking you, and it shows each move as a command.
-
-![The guard dropping an anvil on a zombie](assets/img/master_attack.png){ width="760" loading=lazy }
-
-!!! warning
-
-    The guard is not perfect. It misses some hits, and if it takes too many in a short time it breaks for a few seconds.
-
-"Defense guard starts off" in client settings makes it wait for the key every time you join.
-
-### Projectiles { #masters-attack-projectiles }
-
-Projectiles fly 1.5 times as far.
+Replaces the [Defense Wall](abilities/placement.md#placement-tracker-defense) and hits harder. Bigger is slower and knocks back less.
 
 ## Defense Master { #masters-defense }
 
-Defense Master is about protecting others.
+| | |
+|---|---|
+| ++b++ | bless who you aim at |
+| ++g++ | Defense guard on or off |
+
+### Defense guard { #masters-defense-guard }
+
+With Placement selected it blocks hits from the front and strikes back: crushers, cages, anvils, fangs, lightning and more, depending on the attacker.
+
+![The guard dropping an anvil on a zombie](assets/img/master_attack.png){ width="760" loading=lazy }
+
+It misses some hits, and too many at once break it for a few seconds. "Defense guard starts off" keeps it off until you press the key.
 
 ### Blessing { #masters-defense-bless }
 
-Aim at a player or a mob and press ++b++. A beam hits them and they get helpful effects one after another, shown in a grid in the middle of the screen. Blessing has a cooldown of 10 seconds.
+Gives helpful effects one after another. Cooldown: 10 seconds. It is also a [Beam](abilities/beam.md) mode and a [command](abilities/commands.md#commands-misc-abilities).
 
 ![Blessing another player](assets/img/master_defense.png){ width="760" loading=lazy }
 
-The [Beam](abilities/beam.md) gets a Bless mode as well, and "staff bless" can be cast as a [command](abilities/commands.md#commands-misc-abilities).
-
 ### Shields { #masters-defense-shields }
 
-Your [Shield](abilities/shield.md) lets other players inside, and [Place Shield](abilities/shield.md#shield-place-entities) can put shields on mobs and players.
+Other players can enter your [Shield](abilities/shield.md), and you can [put one on them](abilities/shield.md#shield-place-entities).
 
 ## Combat Master { #masters-combat }
 
-Combat Master is for fighting up close. The staff deals 7 damage and projectiles fly 1.25 times as far.
+| | |
+|---|---|
+| Hold ++b++ | block |
+| ++shift++, Ctrl or Alt with `` ` `` + scroll | width, height or thickness of the [Defense Wall](abilities/placement.md#placement-tracker-defense) |
 
 ### Blocking { #masters-combat-block }
 
-Hold ++b++ to block with the staff, the way swords used to block. Block just as a hit lands to parry it.
+Block just as a hit lands to parry it.
 
 ![Parrying a hit](assets/img/master_combat.png){ width="760" loading=lazy }
 
 ### Knockback { #masters-combat-knockback }
 
-Hits knock back normally. Against a target in netherite armour, they knock back as much as Knockback I.
-
-### Wall shape { #masters-combat-wall }
-
-Shift, Ctrl or Alt with `` ` `` + scroll change the width, height and thickness of the [Defense Wall](abilities/placement.md#placement-tracker-defense).
+Against netherite armour, hits knock back like Knockback I.

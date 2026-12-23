@@ -1,6 +1,12 @@
 # Staff commands
 
-Three commands only the staff understands. Write them in a [custom command](commands.md#commands-custom); the editor suggests every option as you type, so you never have to remember them. `ability` also works in chat while you hold the staff.
+Use them in a [custom command](commands.md#commands-custom). The editor suggests every option as you type.
+
+| | |
+|---|---|
+| [`ability`](#commands-staff-ability) | controls the whole staff, also from chat |
+| [`wait`](#commands-staff-wait) | pauses before the next line |
+| [`execute raycast`](#commands-raycast) | runs a command on what you aim at |
 
 ## ability { #commands-staff-ability }
 
@@ -8,7 +14,7 @@ Three commands only the staff understands. Write them in a [custom command](comm
 ability <ability> [mode] [what to do]
 ```
 
-Switches the staff to that ability and mode and does the rest straight away. Everything is optional after the ability, so `ability shield` just selects Shield.
+Everything after the ability is optional.
 
 ```
 ability projectile controlling_projectiles 20
@@ -64,7 +70,7 @@ ability projectile controlling_projectiles fire
 
 ## Rules { #commands-staff-rules }
 
-`ability` needs you to hold a command staff. Anything the server has [turned off](../settings.md#settings-disable) stays off, and nothing works while you ride the staff unless the server allows it. Counts go up to 64, and the swarm still stops at the server's maximum.
+You need to hold a command staff. What the server [turned off](../settings.md#settings-disable) stays off. Counts go up to 64.
 
 ## wait { #commands-staff-wait }
 
@@ -78,15 +84,40 @@ wait <time>
 | `wait 2s` | two seconds |
 | `wait 1m` | one minute |
 
-Everything after a wait runs later. Waits add up, so two `wait 1s` lines make two seconds.
+Waits add up.
 
-## execute raycast { #commands-staff-raycast }
+
+
+## execute raycast { #commands-raycast }
+
+Runs a command on what is under your crosshair, up to 64 blocks away.
+
+![A raycast placing a gold block](../assets/img/commands_raycast.png){ width="760" loading=lazy }
 
 ```
 execute raycast <block|entity|item|all> run <command>
 ```
 
-Runs the command on whatever is under your crosshair. See [execute raycast](#commands-raycast) for every detail.
+| | |
+|---|---|
+| block | the block you aim at |
+| entity | the mob or player you aim at |
+| item | a dropped item you aim at |
+| all | whichever of those is closest |
+
+### How it works { #commands-raycast-how }
+
+`~` is the place you hit, `@s` is the entity or item you hit.
+
+```
+execute raycast entity run kill
+execute raycast block run setblock ~ ~ ~ air
+execute raycast block run fill ~-1 ~ ~-1 ~1 ~2 ~1 glass
+execute raycast item run data get entity @s
+execute raycast all run particle flame ~ ~1 ~
+```
+
+If you aim at nothing, the line does not run.
 
 ## Putting them together { #commands-staff-examples }
 
@@ -104,38 +135,3 @@ ability projectile normal 10
 execute raycast entity run effect give @s slowness 5 10
 ability electrify
 ```
-
-## Built-in staff commands { #commands-staff-builtin }
-
-The command menu also has the abilities as ready-made commands (`staff shield`, `staff wall`, `staff beam`, `staff electrify`, `staff projectile`, `staff bless`): see [Misc](commands.md#commands-misc-abilities).
-
-## execute raycast { #commands-raycast }
-
-`execute raycast` runs a command on whatever is under your crosshair, up to 64 blocks away. Write it in a custom command, like the other [staff commands]().
-
-![A raycast placing a gold block](../assets/img/commands_raycast.png){ width="760" loading=lazy }
-
-```
-execute raycast <block|entity|item|all> run <command>
-```
-
-| | |
-|---|---|
-| block | the block you aim at |
-| entity | the mob or player you aim at |
-| item | a dropped item you aim at |
-| all | whichever of those is closest |
-
-### How it works { #commands-raycast-how }
-
-The command after run runs as if it were standing at the hit: every `~` coordinate is relative to the thing you hit, and `@s` is the entity or item you hit.
-
-```
-execute raycast entity run kill
-execute raycast block run setblock ~ ~ ~ air
-execute raycast block run fill ~-1 ~ ~-1 ~1 ~2 ~1 glass
-execute raycast item run data get entity @s
-execute raycast all run particle flame ~ ~1 ~
-```
-
-A beam goes from the staff to what was hit. If nothing is under your crosshair, you are told and the line does not run.

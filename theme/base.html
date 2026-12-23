@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% if page and page.title and not page.is_homepage %}{{ page.title|striptags }} - {% endif %}{{ config.site_name }}</title>
+<meta name="description" content="{{ (page and page.meta and page.meta.description) or config.site_description }}">
+{% if page and page.canonical_url %}<link rel="canonical" href="{{ page.canonical_url }}">{% endif %}
+<meta property="og:title" content="{{ (page and page.title and not page.is_homepage and page.title|striptags) or config.site_name }}">
+<meta property="og:description" content="{{ config.site_description }}">
+<meta property="og:image" content="{{ config.site_url }}assets/banner.png">
+<link rel="icon" href="{{ 'assets/icon.png'|url }}">
+<script>document.documentElement.dataset.theme=localStorage.getItem('theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light')</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jersey+15&family=Rubik:ital,wght@0,400;0,500;0,600;1,400&display=swap">
+<link rel="stylesheet" href="{{ 'css/site.css'|url }}">
+</head>
+<body data-base="{{ base_url }}">
+<a class="skip" href="#main">Skip to content</a>
+<header class="top{% if page and page.is_homepage %} at-home{% endif %}">
+  <button class="menu" type="button" aria-label="Pages" aria-expanded="false" aria-controls="nav"><i></i><i></i><i></i></button>
+  <a class="brand" href="{{ nav.homepage.url|url }}"><img src="{{ 'img/logo.webp'|url }}" alt="Command Block Staff wiki" width="192" height="48"></a>
+  <button class="find" type="button">Search the wiki <kbd>/</kbd></button>
+  <nav class="out" aria-label="Links">
+    <a href="https://modrinth.com/mod/command_block_staff_addon">Modrinth</a>
+    <a href="{{ config.repo_url }}">GitHub</a>
+  </nav>
+  <button class="daynight" type="button" aria-label="Switch between day and night"><i></i></button>
+</header>
+{% block body %}{% endblock %}
+<footer class="under">
+  <div class="soil"></div>
+  <p>Command Block Staff Addon by Pandzio21</p>
+  <p><a href="https://modrinth.com/mod/command_block_staff_addon">Modrinth</a> <a href="{{ config.repo_url }}">GitHub</a> <a href="{{ config.repo_url }}/issues">Report a bug</a></p>
+</footer>
+<dialog class="search" aria-label="Search the wiki">
+  <form><input type="search" placeholder="Beam, quickbinds, defense wall" aria-label="Search the wiki" autocomplete="off" spellcheck="false"><button type="button">Close</button></form>
+  <ol></ol>
+  <p></p>
+</dialog>
+<script src="{{ 'js/site.js'|url }}"></script>
+</body>
+</html>

@@ -1,0 +1,36 @@
+{% extends "base.html" %}
+{% set abilities = [
+ ('beam','Beam','beam_hold','Grab mobs and players, carry them, choke them, throw them.','A player holding a pig in the air with the beam'),
+ ('electrify','Electrify','electrify_mob','Freeze whatever you point at and charge blocks.','A zombie frozen by the electric beam'),
+ ('placement','Placement','place_single','Build, fill, move whole walls, raise a Defense Wall.','A player placing a cobblestone block from a distance'),
+ ('projectile','Projectile','projectile_control','Rain arrows, or gather a swarm and send it all at once.','A swarm of arrows waiting behind the player'),
+ ('shield','Shield','shield_dome','A dome around you, or shields placed in the world.','A dome around the player stopping arrows'),
+ ('commands','Commands','commands_cast','Effects, items, structures and your own commands.','A player giving another player a speed effect')] %}
+{% block body %}
+<main id="main" class="home">
+  <section class="world">
+    <h1><img src="{{ 'img/logo.webp'|url }}" alt="Command Block Staff" width="1024" height="256"></h1>
+    <p>Drop a command block into an <a href="https://modrinth.com/mod/avm-staff">AvM Staff Mod</a> staff and you're holding the thing from Animation vs. Minecraft: six abilities, one item, no commands to memorise.</p>
+    <div class="go"><a class="btn main" href="https://modrinth.com/mod/command_block_staff_addon">Download on Modrinth</a><a class="btn" href="{{ 'start/'|url }}">Getting started</a></div>
+    <div class="stage">
+    {% for id,name,img,text,alt in abilities %}
+      <img id="scene-{{ id }}" src="{{ ('assets/img/' ~ img ~ '.png')|url }}" alt="{{ alt }}"{% if not loop.first %} hidden{% endif %}>
+    {% endfor %}
+    </div>
+  </section>
+  <section class="hud">
+    <div class="bar" role="group" aria-label="Abilities">
+    {% for id,name,img,text,alt in abilities %}
+      <button type="button" class="box" data-id="{{ id }}" aria-pressed="{{ 'true' if loop.first else 'false' }}" aria-label="{{ name }}"><img src="{{ ('img/box_' ~ id ~ '_0.png')|url }}" alt="" width="180" height="120"><img src="{{ ('img/box_' ~ id ~ '_1.png')|url }}" alt="" width="180" height="120"></button>
+    {% endfor %}
+    </div>
+    <p class="how">Click a box, or hold <kbd>Z</kbd> and scroll over the bar like in the game.</p>
+    <div class="told" aria-live="polite">
+    {% for id,name,img,text,alt in abilities %}
+      <p id="text-{{ id }}"{% if not loop.first %} hidden{% endif %}>{{ text }} <a href="{{ ('abilities/' ~ id ~ '/')|url }}">Read about {{ name }}</a></p>
+    {% endfor %}
+    </div>
+    <article class="after panel">{{ page.content }}</article>
+  </section>
+</main>
+{% endblock %}

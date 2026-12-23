@@ -27,7 +27,7 @@ Every key below can be changed in Options, Controls, under "Command Block Staff 
 | ++c++ | hold while gripping something with the [Beam](abilities/beam.md#beam-choke) |
 | ++x++ | remove [electrification](abilities/electrify.md) from what you aim at |
 | ++b++ | the action of your [Master enchantment](masters.md) |
-| ++g++ | toggle the [Defense guard](masters.md#masters-attack-guard) |
+| ++g++ | toggle the [Defense guard](masters.md#masters-defense-guard) |
 | Middle click | pick the block you aim at for [Placement](abilities/placement.md) |
 
 ## Screens { #controls-screens }
@@ -97,7 +97,7 @@ Press ++f6++ (or run `/commandstaff quickbinds`), pick an action and press the k
 | Platform on / off | a floor that paves itself under you as you walk |
 | Platform wider / narrower | one block across, 3 to 5 |
 | Platform deeper / shallower | one layer, 1 to 3 |
-| Defense guard on / off | [Attack Master's guard](masters.md#masters-attack-guard) |
+| Defense guard on / off | [Defense Master's guard](masters.md#masters-defense-guard) |
 
 ### Misc { #controls-quickbinds-misc }
 

@@ -52,7 +52,7 @@ Open from the pause menu: Command Block Staff, Configure, Client settings. The A
 | Structure outline color | the structure preview's edges |
 | Structure fill color | the structure preview's faces |
 | CB all faces 'back' | placed command blocks show their back on every face  <small>(default off)</small> |
-| Defense guard starts off | the Attack Master guard waits for its key  <small>(default off)</small> |
+| Defense guard starts off | the Defense Master guard waits for its key  <small>(default off)</small> |
 
 ### Projectile { #settings-client-projectile }
 
